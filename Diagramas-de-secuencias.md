@@ -51,4 +51,5 @@ El administrador desde esta opción obtiene un listado con los pedidos efectuado
 Escenario: Cambio estado pedido.
 
 El administrador dispone de esta funcionalidad consistente en seleccionar el producto y modificar el estado en que se encuentra.
+
 ![sdvojvso](https://github.com/JulioCesarLopezSanjuan/ProyectoFinal/blob/main/cambio%20estado%20pedido.PNG)
