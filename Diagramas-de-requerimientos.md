@@ -2,3 +2,4 @@
 ![a](https://github.com/JulioCesarLopezSanjuan/ProyectoFinal/blob/main/arquitectura%20del%20sistema.PNG)
 ![b](https://github.com/JulioCesarLopezSanjuan/ProyectoFinal/blob/main/Sistema%20de%20transacciones.PNG)
 ![c](https://github.com/JulioCesarLopezSanjuan/ProyectoFinal/blob/main/Gestion%20de%20cuentas%20de%20usuario.PNG)
+![d](https://github.com/JulioCesarLopezSanjuan/ProyectoFinal/blob/main/Requisitos%20no%20funcionales.PNG)
